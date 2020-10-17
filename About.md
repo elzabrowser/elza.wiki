@@ -1,0 +1,1 @@
+Elza Browser is building a free and secure access point to the (entire) internet for all needs and empowering your right to stay anonymous if you choose to.
